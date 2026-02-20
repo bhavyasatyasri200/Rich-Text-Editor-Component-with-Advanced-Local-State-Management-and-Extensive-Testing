@@ -1,0 +1,105 @@
+.editorContent {
+  flex: 1;
+  padding: 1.5rem;
+  min-height: 300px;
+  overflow-y: auto;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+  background: var(--bg-color);
+  outline: none;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.editorContent:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: -2px;
+}
+
+.editorContent p {
+  margin: 0.5rem 0;
+}
+
+.editorContent h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 1rem 0;
+  line-height: 1.2;
+}
+
+.editorContent h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin: 0.875rem 0;
+  line-height: 1.3;
+}
+
+.editorContent h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.75rem 0;
+  line-height: 1.4;
+}
+
+.editorContent strong,
+.editorContent b {
+  font-weight: 700;
+}
+
+.editorContent em,
+.editorContent i {
+  font-style: italic;
+}
+
+.editorContent u {
+  text-decoration: underline;
+}
+
+.editorContent:empty:before {
+  content: attr(data-placeholder);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+/* Responsive font sizes */
+@media (max-width: 768px) {
+  .editorContent {
+    padding: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .editorContent h1 {
+    font-size: 1.75rem;
+  }
+
+  .editorContent h2 {
+    font-size: 1.5rem;
+  }
+
+  .editorContent h3 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .editorContent {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+    min-height: 200px;
+  }
+
+  .editorContent h1 {
+    font-size: 1.5rem;
+  }
+
+  .editorContent h2 {
+    font-size: 1.25rem;
+  }
+
+  .editorContent h3 {
+    font-size: 1.1rem;
+  }
+}
+
+

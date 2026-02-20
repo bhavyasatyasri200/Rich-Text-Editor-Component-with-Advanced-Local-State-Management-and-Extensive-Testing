@@ -1,0 +1,106 @@
+.presenceIndicators {
+  padding: 1rem 1.5rem;
+  background: var(--light-color);
+  border-top: 1px solid var(--border-color);
+}
+
+.presenceTitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.userList {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.userItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.statusIndicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  transition: var(--transition);
+}
+
+.statusIndicator.active {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.statusIndicator.inactive {
+  opacity: 0.4;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.userName {
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.activeBadge {
+  background: var(--success-color);
+  color: white;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .presenceIndicators {
+    padding: 0.75rem 1rem;
+  }
+
+  .presenceTitle {
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .userList {
+    gap: 0.75rem;
+  }
+
+  .userItem {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .presenceIndicators {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .userList {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .activeBadge {
+    font-size: 0.7rem;
+    padding: 0.15rem 0.4rem;
+  }
+}
+
+
