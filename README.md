@@ -52,9 +52,10 @@ A feature-rich, production-ready Rich Text Editor component built with React, fe
 
 ### Screenshots
 Screenshots are provided in screenshots folder.
-
+## Live Demo
+https://papaya-pithivier-ac4b4d.netlify.app/
 ### Video Demo
-[Watch the video demo on YouTube/Vimeo/Loom](https://example.com/demo) - *Note: Replace with your actual video link*
+https://youtu.be/8jh9Ak5u3Wg
 
 ## Installation
 
@@ -148,30 +149,7 @@ Available environment variables:
 - `NODE_ENV`: Set to `development`, `production`, or `test`
 - `VITE_PORT`: Port for development server (default: 5173)
 
-## Usage
 
-### Basic Usage
-
-```jsx
-import RichTextEditor from './components/RichTextEditor'
-
-function App() {
-  const [content, setContent] = useState('')
-
-  const handleChange = (newContent) => {
-    setContent(newContent)
-    // newContent is an HTML string
-    console.log('Editor content:', newContent)
-  }
-
-  return (
-    <RichTextEditor
-      initialContent="<p>Start typing here...</p>"
-      onChange={handleChange}
-    />
-  )
-}
-```
 
 ### Props
 
