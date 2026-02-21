@@ -10,7 +10,6 @@ A feature-rich, production-ready Rich Text Editor component built with React, fe
 ## Table of Contents
 
 - [Features](#features)
-- [Demo](#demo)
 - [Installation](#installation)
 - [Usage](#usage)
 - [Architecture](#architecture)
@@ -52,15 +51,7 @@ A feature-rich, production-ready Rich Text Editor component built with React, fe
 ## Demo
 
 ### Screenshots
-
-#### Desktop View
-![Desktop View](screenshots/desktop.png)
-
-#### Tablet View
-![Tablet View](screenshots/tablet.png)
-
-#### Mobile View
-![Mobile View](screenshots/mobile.png)
+Screenshots are provided in screenshots folder.
 
 ### Video Demo
 [Watch the video demo on YouTube/Vimeo/Loom](https://example.com/demo) - *Note: Replace with your actual video link*
